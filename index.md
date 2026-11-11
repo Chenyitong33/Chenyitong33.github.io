@@ -3,9 +3,7 @@
 </div>
 
 <br>
-Hi, I'm Yitong. 
-
-I graduated from the University of Melbourne in 2019. My master’s research focused on Near-Infrared Spectroscopy (NIRS) with my supervisor [Vassilis Kostakos](https://www.kostakos.org/). I enrolled in the PhD program at the University of Minho, Portugal in the 2025/2026 academic year, under the joint supervision of [Adriano José Conceição Tavares](https://algoritmi.uminho.pt/user/adriano-jose-conceicao-tavares/), [Carlos S. Lima](https://www.cmems.uminho.pt/people/carlos-s-lima/) and [Yanchun Liang](https://ccst.jlu.edu.cn/info/1196/17215.htm). My ongoing research continues to focus on machine learning and Near-Infrared Spectroscopy (NIRS).
+Hi, I'm Yitong. I graduated from the University of Melbourne in 2019. My master’s research focused on Near-Infrared Spectroscopy (NIRS) with my supervisor [Vassilis Kostakos](https://www.kostakos.org/). I enrolled in the PhD program at the University of Minho, Portugal in the 2025/2026 academic year, under the joint supervision of [Adriano José Conceição Tavares](https://algoritmi.uminho.pt/user/adriano-jose-conceicao-tavares/), [Carlos S. Lima](https://www.cmems.uminho.pt/people/carlos-s-lima/) and [Yanchun Liang](https://ccst.jlu.edu.cn/info/1196/17215.htm). My ongoing research continues to focus on machine learning and Near-Infrared Spectroscopy (NIRS).
 
 ## Let’s Connect!
 I’m always open to discussions on potential collaborations. Feel free to reach out:
